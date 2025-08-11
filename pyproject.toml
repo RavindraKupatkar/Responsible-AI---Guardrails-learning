@@ -1,0 +1,12 @@
+[project]
+name = "guardrails-learnings"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "chainlit>=2.6.8",
+    "groq>=0.31.0",
+    "openai-agents>=0.2.5",
+    "python-dotenv>=1.1.1",
+]
